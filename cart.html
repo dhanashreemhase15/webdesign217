@@ -1,0 +1,117 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart page</title>
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 mt-4">
+                <nav class="navbar navbar-expand-lg bg-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">Estore</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="cart.html">Cart</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link " href="contact.html">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link " href="register.html">Register</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link " href="login.html">login</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link " href="#">Logout</a>
+                        </li>
+                    </ul>
+                    </div>
+                </div>
+                </nav>
+            </div>  <!-- navbar col div end-->  
+        </div><!-- navbar row div end -->
+
+    <!-- main start-->
+    <div class="row mt-4">
+        <div class="col-md-9">
+            <h5 class="bg-danger text-white p-2">Customer Details</h5>
+            <p><strong>Name:</strong>Anonymous</p>
+            <p><strong>Mobile:</strong>9999999999</p>
+            <p><strong>Email ID:</strong>anonymous@gmail.com</p>
+            <h5 class="bg-danger text-white p-2">Product Details</h5>
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="assets/images/vivo1.jpg" alt="" width="100%" />
+                </div>
+                <div class="col-md-8">
+                    <p><strong>Product Name:</strong>Product 1</p>
+                    <p><strong>Product Price:</strong>Rs.1000</p>
+                    <p><strong>Product Category:</strong>Mobile</p>
+                    <p><strong>Product Description:</strong>Best in market</p>
+                    <p>
+                        <a hre="#" class="btn btn-danger">-</a>
+                        <input type="number" name="qty"/>
+                        <a hre="#" class="btn btn-success">+</a>
+                    </p>
+                    <a href="#" class="btn btn-danger">Remove</a>
+                </div>
+            </div><!-- product details div end-->
+        </div><!-- customer and product details div end-->
+        <div class="col-md-3">
+            <h5 class="bg-danger text-white p-2">Total Amount</h5>
+            <p><strong>Total(2 items):</strong>Rs.15000</p>
+            <hr>
+            <p><strong>Total Amount:</strong>Rs.15000</p>
+            <a href="placeorder.html" class="btn btn-success">Place Order</a>
+        </div><!-- total amount div end-->
+    </div>
+    <!-- main end-->
+
+    <!-- footer start -->
+    <div class="row mt-3 bg-light">
+        <div class="col-md-4">
+            <h5>Address</h5><hr/>
+            2nd floor, landmark building<br/>
+            Near FC Road<br/>
+            Shivaji Nagar - Pune<br>
+            <p>
+                <i class="bi bi-telephone-fill"></i>: 9999999999
+            </p>
+        </div>
+        <div class="col-md-4">
+            <h5>Quick links</h5><hr/>
+            <p><a href="index.html" class="anchor">Home</a></p>
+            <p><a href="about.html" class="anchor">About</a></p>
+            <p><a href="contact.html" class="anchor">contact</a></p>
+            <p><a href="cart.html" class="anchor">Cart</a></p>
+        </div>
+        <div class="col-md-4">
+            <h5>Contact Us</h5><hr/>
+            <h5><a href="https://www.facebook.com/"><i class="bi bi-facebook"></i></a></h5>
+            <h5><a href="https://www.twitter.com/"><i class="bi bi-twitter"></i></a></h5>
+            <h5><a href="https://www.linkedin.com/"><i class="bi bi-linkedin"></i></a></h5>
+            <h5><a href="https://www.instagram.com/"><i class="bi bi-instagram"></i></a></h5>
+        </div>
+    </div>
+    </div><!-- container end-->
+  
+    <script src="assets/js/bootstrap.min.js"></script>
+</body>
+</html>
